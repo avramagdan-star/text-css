@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+    <head>
+        <style>
+            .para2 {
+                font-style: italic;
+            }
+            </style>
+            <p class="para1">this is normal text</p>
+            <p class="para2">this is italic text</p>
+            </head>
+            </html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+    <head>
+        <style>
+            .p1{
+                font-size: 12px;
+            }
+            .p2{
+                font-size: 32px;
+            }
+            .p3{
+                font-size: 80px;
+            }
+            </style>
+        <p class="p1">12 pixels</p>
+        <p class="p2">32 pixels</p>
+        <p class="p3">80 pixels</p>
+        </head>
+        </html>
